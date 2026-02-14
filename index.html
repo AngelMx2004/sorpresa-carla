@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Carla ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #1a1a24; 
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* --- Fondo con imágenes --- */
+        .background-collage {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            grid-template-rows: repeat(3, 1fr);
+            gap: 0;
+            /* --- AQUÍ ESTÁ EL CAMBIO: Menos desenfoque (8px) --- */
+            filter: blur(8px) brightness(0.7) saturate(1.1);
+            transform: scale(1.1);
+        }
+
+        .bg-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* --- La carta --- */
+        .card {
+            background: rgba(30, 30, 35, 0.85);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            max-width: 600px;
+            width: 85%;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #ff6bada3;
+            font-size: 3rem;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #e0e0e0; 
+            margin-bottom: 20px;
+            text-align: justify;
+            text-align-last: center;
+        }
+
+        .highlight {
+            color: #ff85c1;
+            font-weight: 600;
+        }
+
+        /* --- Rosas del final --- */
+        .roses-container {
+            margin-top: 40px;
+            font-size: 3.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .rose {
+            display: inline-block;
+            animation: latido 2.5s infinite ease-in-out;
+            filter: drop-shadow(0 0 10px rgba(214, 51, 132, 0.5));
+        }
+
+        .rose:nth-child(1) { animation-delay: 0s; }
+        .rose:nth-child(2) { animation-delay: 0.5s; }
+        .rose:nth-child(3) { animation-delay: 1s; }
+
+        @keyframes latido {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="background-collage">
+        <img src="image_0.png" class="bg-img" alt="">
+        <img src="image_1.png" class="bg-img" alt="">
+        <img src="image_2.png" class="bg-img" alt="">
+        <img src="image_3.png" class="bg-img" alt="">
+        <img src="image_4.png" class="bg-img" alt="">
+        <img src="image_6.png" class="bg-img" alt="">
+        <img src="image_5.png" class="bg-img" alt="">
+        <img src="image_0.png" class="bg-img" alt="">
+        <img src="image_1.png" class="bg-img" alt="">
+    </div>
+
+    <div class="card">
+        <h1>Para Carla</h1>
+        
+        <p>Carla, quiero sincerarme contigo. No sabes el impacto que has tenido en mi vida, ni cuántas veces me has inspirado. No tienes idea de cuántas veces te he usado como mi motivación, cuántas veces he soñado contigo y cuántas veces has estado en mi mente; son infinitas.</p>
+
+        <p>En casi un año de conocernos, nunca he dejado de quererte, admirarte, amarte y apreciarte. Ni un solo segundo he podido sacarte de mi cabeza.</p>
+
+        <p class="highlight">En mis días nublados, eres el sol que me despeja, y en mis noches, la luna que ilumina mi camino.</p>
+
+        <p>Realmente quiero seguir conociéndote. Eres la persona más importante de mi vida, la que se ganó mi corazón por completo. Quiero seguir contigo mañana y hasta donde la vida y el tiempo nos alcancen.</p>
+
+        <p>Te quiero mucho, Carlita. Por favor, nunca cambies. <br><strong>Eres la mejor persona que he podido conocer hasta el día de hoy.</strong></p>
+
+        <div class="roses-container">
+            <span class="rose">🌹</span>
+            <span class="rose">🌹</span>
+            <span class="rose">🌹</span>
+        </div>
+    </div>
+
+</body>
+</html>
